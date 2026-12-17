@@ -1,0 +1,73 @@
+# PROJECT BRIEF: 67 MAIN STREET
+**Platform:** Squarespace (Blueprint AI)
+**Purpose:** Official website for the 67 Main Street property/project.
+
+---
+
+## 1. SQUARESPACE AI PROMPT (Copy & Paste into Squarespace Setup)
+> **Prompt:** "Build a modern, welcoming website for 67 Main Street, a premier commercial/mixed-use restoration and community hub located in the heart of downtown. The site needs to showcase the property's historic charm blended with modern amenities, highlight available retail/office spaces, share project updates, and provide a clear contact form for leasing inquiries and community partnerships. Use an architectural, warm, and sophisticated aesthetic with clean typography."
+
+---
+
+## 2. BRAND IDENTITY & DESIGN DIRECTION
+*   **Vibe / Aesthetic:** Historic preservation meets modern sophistication. Clean, accessible, community-focused, and professional.
+*   **Suggested Color Palette:** 
+    *   Primary: Deep Charcoal or Historic Brick Red (`#2C2C2C` or `#7A3B2E`)
+    *   Secondary: Warm Cream / Limestone (`#F5F2EB`)
+    *   Accent: Brushed Brass / Sage Green (`#B5945B` or `#4A5D4E`)
+*   **Typography:** Classic serif for headings (e.g., Playfair Display, Cormorant) paired with a clean sans-serif for body text (e.g., Inter, DM Sans).
+
+---
+
+## 3. SITE STRUCTURE & PAGE NEEDS
+
+### Page 1: Home
+*   **Hero Section:** High-resolution exterior photo/rendering of 67 Main Street.
+    *   *Headline:* "67 Main Street: Where Heritage Meets Modern Commerce."
+    *   *Subheadline:* "Revitalizing the heart of downtown with thoughtfully designed retail, office, and community spaces."
+    *   *Primary CTA Button:* "Inquire About Leasing" (links to Contact)
+    *   *Secondary CTA Button:* "Explore the Spaces" (links to Spaces/Floorplans)
+*   **Project Overview:** Brief 2-3 sentence summary of the vision for 67 Main Street.
+*   **Key Highlights (3-Column Grid):**
+    1.  *Prime Downtown Location:* High foot traffic, central visibility, and accessible parking.
+    2.  *Modernized Infrastructure:* Updated HVAC, high-speed fiber internet, and ADA accessibility.
+    3.  *Historic Character:* Preserved architectural details, exposed brick, and expansive storefront windows.
+*   **Callout Banner:** "Now Leasing for [Insert Target Season/Year] – Schedule a Walkthrough Today."
+
+### Page 2: The Spaces (Leasing & Floorplans)
+*   **Ground Floor Retail / Restaurant:**
+    *   Square footage: [Insert Sq. Ft.]
+    *   Features: Street-level frontage, large display windows, patio/grease-trap potential (if applicable).
+*   **Second/Upper Floor Office / Studio:**
+    *   Square footage: [Insert Sq. Ft.]
+    *   Features: Natural light, private entrance, flexible open-concept layout.
+*   **Downloadable Asset:** Placeholder button for "Download Floorplans & Spec Sheet (PDF)".
+
+### Page 3: About & Vision (The Story)
+*   **History of 67 Main Street:** Brief background on the building's significance to the local Main Street district.
+*   **Renovation & Sustainability:** Details on the restoration process, local craftsmanship, and energy-efficient upgrades.
+*   **Project Timeline / Updates:** A simple milestone tracker (e.g., Acquisition -> Exterior Restoration -> Interior Build-out -> Grand Opening).
+
+### Page 4: Location & Neighborhood
+*   **Interactive Map:** Pin dropped at 67 Main Street.
+*   **Neighborhood Perks:** Highlight nearby anchor businesses, public transit/parking, parks, and town events that drive foot traffic.
+
+### Page 5: Contact & Leasing Inquiries
+*   **Contact Form Fields:**
+    *   Full Name (Required)
+    *   Email Address (Required)
+    *   Phone Number
+    *   Business Name / Concept
+    *   Space of Interest (Dropdown: Ground Floor Retail, Upper Floor Office, General Inquiry)
+    *   Estimated Square Footage Needed
+    *   Message / Timeline
+*   **Direct Contact Info:** Leasing agent/owner name, email, phone number, and social media links.
+
+---
+
+## 4. CHECKLIST BEFORE LAUNCHING
+- [ ] Replace all `[Insert ...]` bracketed placeholders with exact numbers and dates.
+- [ ] Upload high-res photos, architectural renderings, and floorplan PDFs.
+- [ ] Connect custom domain (e.g., `67mainstreet.com`).
+- [ ] Set up form notifications to go directly to your leasing email.
+- [ ] Preview mobile responsiveness before publishing.
